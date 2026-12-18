@@ -1,0 +1,8 @@
+{
+  "name": "Remix 10 Flag Atlas GITHUB",
+  "description": "Guess 10 world country flags from studio flag photographs with Chinese, Pinyin, and English answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
